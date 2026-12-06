@@ -1,0 +1,18 @@
+{
+	"/": [],
+	"/api/v1/config/[sgbd]": [
+		"src/routes/api/v1/config/[sgbd]/+server.ts"
+	],
+	"/api/v1/evaluate": [
+		"src/routes/api/v1/evaluate/+server.ts"
+	],
+	"/api/v1/health": [
+		"src/routes/api/v1/health/+server.ts"
+	],
+	"/api/v1/parse": [
+		"src/routes/api/v1/parse/+server.ts"
+	],
+	"/api/v1/rules": [
+		"src/routes/api/v1/rules/+server.ts"
+	]
+}

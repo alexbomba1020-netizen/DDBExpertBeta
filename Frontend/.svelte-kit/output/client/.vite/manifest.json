@@ -1,0 +1,86 @@
+{
+  "../node_modules/.bun/@sveltejs+kit@2.70.4+c0c662a0457c2961/node_modules/@sveltejs/kit/src/runtime/client/entry.js": {
+    "file": "_app/immutable/entry/start.FE7NJ8rm.js",
+    "name": "entry/start",
+    "src": "../node_modules/.bun/@sveltejs+kit@2.70.4+c0c662a0457c2961/node_modules/@sveltejs/kit/src/runtime/client/entry.js",
+    "isEntry": true,
+    "imports": [
+      "_DNvD-z9h.js"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/app.js": {
+    "file": "_app/immutable/entry/app.PVHMrfqI.js",
+    "name": "entry/app",
+    "src": ".svelte-kit/generated/client-optimized/app.js",
+    "isEntry": true,
+    "imports": [
+      "_DXPBAILy.js",
+      "_DREnM1wG.js"
+    ],
+    "dynamicImports": [
+      ".svelte-kit/generated/client-optimized/nodes/0.js",
+      ".svelte-kit/generated/client-optimized/nodes/1.js",
+      ".svelte-kit/generated/client-optimized/nodes/2.js",
+      ".svelte-kit/generated/shared/error-template.js"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/0.js": {
+    "file": "_app/immutable/nodes/0.CDPfEssk.js",
+    "name": "nodes/0",
+    "src": ".svelte-kit/generated/client-optimized/nodes/0.js",
+    "isEntry": true,
+    "imports": [
+      "_DREnM1wG.js",
+      "_DXPBAILy.js"
+    ],
+    "css": [
+      "_app/immutable/assets/0.SRp31Tc2.css"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/1.js": {
+    "file": "_app/immutable/nodes/1.nwGFlgJS.js",
+    "name": "nodes/1",
+    "src": ".svelte-kit/generated/client-optimized/nodes/1.js",
+    "isEntry": true,
+    "imports": [
+      "_DREnM1wG.js",
+      "_DXPBAILy.js",
+      "_DNvD-z9h.js"
+    ]
+  },
+  ".svelte-kit/generated/client-optimized/nodes/2.js": {
+    "file": "_app/immutable/nodes/2.C_Sxpine.js",
+    "name": "nodes/2",
+    "src": ".svelte-kit/generated/client-optimized/nodes/2.js",
+    "isEntry": true,
+    "imports": [
+      "_DREnM1wG.js",
+      "_DXPBAILy.js",
+      "_DNvD-z9h.js"
+    ]
+  },
+  ".svelte-kit/generated/shared/error-template.js": {
+    "file": "_app/immutable/chunks/Bjy-W4x2.js",
+    "name": "error-template",
+    "src": ".svelte-kit/generated/shared/error-template.js",
+    "isDynamicEntry": true
+  },
+  "_DNvD-z9h.js": {
+    "file": "_app/immutable/chunks/DNvD-z9h.js",
+    "name": "client",
+    "imports": [
+      "_DXPBAILy.js"
+    ]
+  },
+  "_DREnM1wG.js": {
+    "file": "_app/immutable/chunks/DREnM1wG.js",
+    "name": "disclose-version",
+    "imports": [
+      "_DXPBAILy.js"
+    ]
+  },
+  "_DXPBAILy.js": {
+    "file": "_app/immutable/chunks/DXPBAILy.js",
+    "name": "index-client"
+  }
+}
